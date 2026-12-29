@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29 12:00:01 UTC",
-  "total": 520,
+  "generated_at": "2026-12-29 19:51:14 UTC",
+  "total": 458,
   "channels": [
     {
       "name": "CCTV-1",
@@ -11,14 +11,14 @@
     },
     {
       "name": "CCTV-2",
-      "url": "http://107.150.60.122/live/cctv2hd.m3u8",
+      "url": "http://192.151.150.154/live/cctv2hd.m3u8",
       "logo": "https://live.fanmingming.cn/tv/CCTV-2.png",
       "group": "央视频道",
       "latency_ms": null
     },
     {
       "name": "CCTV-3",
-      "url": "http://69.30.245.50/live/cctv3.m3u8",
+      "url": "http://74.91.26.218:82/live/cctv3hd.m3u8",
       "logo": "https://live.fanmingming.cn/tv/CCTV-3.png",
       "group": "央视频道",
       "latency_ms": null
@@ -53,7 +53,7 @@
     },
     {
       "name": "CCTV-5+",
-      "url": "http://120.76.248.139/live/bfgd/4200000246.m3u8",
+      "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009",
       "logo": "https://live.fanmingming.cn/tv/CCTV-5+.png",
       "group": "央视频道",
       "latency_ms": null
@@ -74,14 +74,14 @@
     },
     {
       "name": "CCTV-8",
-      "url": "http://69.30.245.50/live/cctv8.m3u8",
+      "url": "http://74.91.26.218:82/live/cctv8hd.m3u8",
       "logo": "https://live.fanmingming.cn/tv/CCTV-8.png",
       "group": "央视频道",
       "latency_ms": null
     },
     {
       "name": "CCTV-9",
-      "url": "http://192.151.150.154/live/cctv9hd.m3u8",
+      "url": "http://74.91.26.218:82/live/cctv9hd.m3u8",
       "logo": "https://live.fanmingming.cn/tv/CCTV-9.png",
       "group": "央视频道",
       "latency_ms": null
@@ -172,21 +172,14 @@
     },
     {
       "name": "CGTN西语",
-      "url": "https://0472.org/hls/cgtnx.m3u8",
+      "url": "http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8",
       "logo": "https://live.fanmingming.cn/tv/CGTN西语.png",
       "group": "央视频道",
       "latency_ms": null
     },
     {
-      "name": "CGTN记录",
-      "url": "https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8",
-      "logo": "https://live.fanmingming.cn/tv/CGTN记录.png",
-      "group": "央视频道",
-      "latency_ms": null
-    },
-    {
       "name": "CGTN阿语",
-      "url": "https://0472.org/hls/cgtna.m3u8",
+      "url": "http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8",
       "logo": "https://live.fanmingming.cn/tv/CGTN阿语.png",
       "group": "央视频道",
       "latency_ms": null
@@ -200,15 +193,8 @@
     },
     {
       "name": "CHC家庭影院",
-      "url": "http://198.204.228.26/live/chcjt.m3u8",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/chcjt.m3u8?auth=testpub",
       "logo": "https://live.fanmingming.cn/tv/CHC家庭影院.png",
-      "group": "央视频道",
-      "latency_ms": null
-    },
-    {
-      "name": "熊猫直播",
-      "url": "https://gcwbndali.v.myalicdn.com/gcwbnd/ipanda1000_2/index.m3u8",
-      "logo": "https://live.fanmingming.cn/tv/熊猫直播.png",
       "group": "央视频道",
       "latency_ms": null
     },
@@ -228,7 +214,7 @@
     },
     {
       "name": "东方卫视",
-      "url": "http://38.75.136.137:98/gslb/dsdqpub/dfwshd.m3u8?auth=testpub",
+      "url": "http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009",
       "logo": "https://live.fanmingming.cn/tv/东方卫视.png",
       "group": "卫视频道",
       "latency_ms": null
@@ -269,13 +255,6 @@
       "latency_ms": null
     },
     {
-      "name": "凤凰卫视台",
-      "url": "http://php.jdshipin.com/TVOD/iptv.php?id=fhzw",
-      "logo": "https://live.fanmingming.cn/tv/凤凰卫视台.png",
-      "group": "卫视频道",
-      "latency_ms": null
-    },
-    {
       "name": "北京卫视",
       "url": "http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009",
       "logo": "https://live.fanmingming.cn/tv/北京卫视.png",
@@ -284,7 +263,7 @@
     },
     {
       "name": "厦门卫视",
-      "url": "http://198.204.228.26/live/xmws.m3u8",
+      "url": "http://192.151.150.154/live/xmws.m3u8",
       "logo": "https://live.fanmingming.cn/tv/厦门卫视.png",
       "group": "卫视频道",
       "latency_ms": null
@@ -312,7 +291,7 @@
     },
     {
       "name": "天津卫视",
-      "url": "http://38.75.136.137:98/gslb/dsdqpub/tjwshd.m3u8?auth=testpub",
+      "url": "http://107.150.60.122/live/tjwshd.m3u8",
       "logo": "https://live.fanmingming.cn/tv/天津卫视.png",
       "group": "卫视频道",
       "latency_ms": null
@@ -347,7 +326,7 @@
     },
     {
       "name": "广东卫视",
-      "url": "http://38.75.136.137:98/gslb/dsdqpub/gdwshd.m3u8?auth=testpub",
+      "url": "https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4",
       "logo": "https://live.fanmingming.cn/tv/广东卫视.png",
       "group": "卫视频道",
       "latency_ms": null
@@ -361,7 +340,7 @@
     },
     {
       "name": "延边卫视",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#",
+      "url": "https://srs.iyb983.cn:443/video/CYS/index.m3u8",
       "logo": "https://live.fanmingming.cn/tv/延边卫视.png",
       "group": "卫视频道",
       "latency_ms": null
@@ -375,15 +354,8 @@
     },
     {
       "name": "江苏卫视",
-      "url": "http://38.75.136.137:98/gslb/dsdqbv/jswshd.m3u8?auth=test20251009",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/jswshd.m3u8?auth=testpub",
       "logo": "https://live.fanmingming.cn/tv/江苏卫视.png",
-      "group": "卫视频道",
-      "latency_ms": null
-    },
-    {
-      "name": "江苏卫视4K",
-      "url": "http://8.138.7.223/tv/jsws4k.php",
-      "logo": "https://live.fanmingming.cn/tv/江苏卫视4K.png",
       "group": "卫视频道",
       "latency_ms": null
     },
@@ -396,7 +368,7 @@
     },
     {
       "name": "河北卫视",
-      "url": "http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hewshd",
       "logo": "https://live.fanmingming.cn/tv/河北卫视.png",
       "group": "卫视频道",
       "latency_ms": null
@@ -410,7 +382,7 @@
     },
     {
       "name": "浙江卫视",
-      "url": "http://107.150.60.122/live/zjwshd.m3u8",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/zjwshd.m3u8?auth=testpub",
       "logo": "https://live.fanmingming.cn/tv/浙江卫视.png",
       "group": "卫视频道",
       "latency_ms": null
@@ -458,30 +430,9 @@
       "latency_ms": null
     },
     {
-      "name": "澳门卫视",
-      "url": "http://php.jdshipin.com:8880/TVOD/iptv.php?id=as",
-      "logo": "https://live.fanmingming.cn/tv/澳门卫视.png",
-      "group": "卫视频道",
-      "latency_ms": null
-    },
-    {
-      "name": "珠江卫视",
-      "url": "http://iptv.4666888.xyz/iptv2A.php?id=19",
-      "logo": "https://live.fanmingming.cn/tv/珠江卫视.png",
-      "group": "卫视频道",
-      "latency_ms": null
-    },
-    {
       "name": "甘肃卫视",
       "url": "http://38.75.136.137:98/gslb/dsdqpub/gswshd.m3u8?auth=testpub",
       "logo": "https://live.fanmingming.cn/tv/甘肃卫视.png",
-      "group": "卫视频道",
-      "latency_ms": null
-    },
-    {
-      "name": "福建海峡卫视",
-      "url": "http://r.jdshipin.com/WtYt3",
-      "logo": "https://live.fanmingming.cn/tv/福建海峡卫视.png",
       "group": "卫视频道",
       "latency_ms": null
     },
@@ -515,7 +466,7 @@
     },
     {
       "name": "陕西卫视",
-      "url": "http://107.150.60.122/live/snwshd.m3u8",
+      "url": "http://192.151.150.154/live/snwshd.m3u8",
       "logo": "https://live.fanmingming.cn/tv/陕西卫视.png",
       "group": "卫视频道",
       "latency_ms": null
@@ -598,6 +549,20 @@
       "latency_ms": null
     },
     {
+      "name": "鬼吹灯之云南虫谷",
+      "url": "https://live.metshop.top/huya/11352898",
+      "logo": "https://live.fanmingming.cn/tv/鬼吹灯之云南虫谷.png",
+      "group": "云南频道",
+      "latency_ms": null
+    },
+    {
+      "name": "鬼吹灯之精绝古城",
+      "url": "https://live.metshop.top/huya/11352871",
+      "logo": "https://live.fanmingming.cn/tv/鬼吹灯之精绝古城.png",
+      "group": "云南频道",
+      "latency_ms": null
+    },
+    {
       "name": "浙江经济生活",
       "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8",
       "logo": "https://live.fanmingming.cn/tv/浙江经济生活.png",
@@ -615,13 +580,6 @@
       "name": "东森财经新闻",
       "url": "https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV03.m3u8",
       "logo": "https://live.fanmingming.cn/tv/东森财经新闻.png",
-      "group": "北京频道",
-      "latency_ms": null
-    },
-    {
-      "name": "刀刀影院",
-      "url": "http://www.goodiptv.club/douyu/747764",
-      "logo": "https://live.fanmingming.cn/tv/刀刀影院.png",
       "group": "北京频道",
       "latency_ms": null
     },
@@ -647,17 +605,10 @@
       "latency_ms": null
     },
     {
-      "name": "耀才财经",
-      "url": "https://v3.mediacast.hk/webcast/bshdlive-pc/chunklist_w99771165.m3u8",
-      "logo": "https://live.fanmingming.cn/tv/耀才财经.png",
-      "group": "北京频道",
-      "latency_ms": null
-    },
-    {
-      "name": "邵氏影院",
-      "url": "http://www.goodiptv.club/douyu/4246519",
-      "logo": "https://live.fanmingming.cn/tv/邵氏影院.png",
-      "group": "北京频道",
+      "name": "金鹰卡通",
+      "url": "http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4NTk5NjQ1JnV1aWQ9OWRmMTdmN2YwNTgwNGI5MWI2ODNkMjljZmU3ZjM5N2Umcz1hYmQ1ZWVhZjM3ZjIxNTUxNjdmNjUzZTRkNjJkYTc4MSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/JYKTMPP360.m3u8",
+      "logo": "https://live.fanmingming.cn/tv/金鹰卡通.png",
+      "group": "卫视频道",
       "latency_ms": null
     },
     {
@@ -710,13 +661,6 @@
       "latency_ms": null
     },
     {
-      "name": "叙州新闻综合",
-      "url": "http://pili-live-hls.ybcxjd.com/jdh-live/2108111201035597.m3u8?zsicd",
-      "logo": "https://live.fanmingming.cn/tv/叙州新闻综合.png",
-      "group": "四川频道",
-      "latency_ms": null
-    },
-    {
       "name": "名山综合",
       "url": "https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8",
       "logo": "https://live.fanmingming.cn/tv/名山综合.png",
@@ -732,7 +676,7 @@
     },
     {
       "name": "广安公共",
-      "url": "http://live1.gatv.com.cn:85/live/GGPD.m3u8",
+      "url": "http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8",
       "logo": "https://live.fanmingming.cn/tv/广安公共.png",
       "group": "四川频道",
       "latency_ms": null
@@ -746,7 +690,7 @@
     },
     {
       "name": "松潘新闻综合",
-      "url": "http://live.spccmc.com:90/live/spxwzh.m3u8?zsicd",
+      "url": "http://live.spccmc.com:90/live/spxwzh.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]",
       "logo": "https://live.fanmingming.cn/tv/松潘新闻综合.png",
       "group": "四川频道",
       "latency_ms": null
@@ -781,7 +725,7 @@
     },
     {
       "name": "金川新闻综合",
-      "url": "http://139.203.180.9:90/live/zhxw.m3u8",
+      "url": "http://live.jinchuanrmt.com:90/live/zhxw.m3u8?zsicd",
       "logo": "https://live.fanmingming.cn/tv/金川新闻综合.png",
       "group": "四川频道",
       "latency_ms": null
@@ -804,13 +748,6 @@
       "name": "天津体育",
       "url": "http://38.75.136.137:98/gslb/dsdqpub/tjtv5.m3u8?auth=testpub",
       "logo": "https://live.fanmingming.cn/tv/天津体育.png",
-      "group": "天津频道",
-      "latency_ms": null
-    },
-    {
-      "name": "河北4K",
-      "url": "https://event.pull.hebtv.com:443/live/live101.m3u8",
-      "logo": "https://live.fanmingming.cn/tv/河北4K.png",
       "group": "天津频道",
       "latency_ms": null
     },
@@ -851,7 +788,7 @@
     },
     {
       "name": "亳州农村",
-      "url": "http://zbbf2.ahbztv.com/live/418.m3u8?zanhd",
+      "url": "http://zbbf2.ahbztv.com/live/418.m3u8",
       "logo": "https://live.fanmingming.cn/tv/亳州农村.png",
       "group": "安徽频道",
       "latency_ms": null
@@ -864,23 +801,9 @@
       "latency_ms": null
     },
     {
-      "name": "六安新闻综合",
-      "url": "http://ls.qingting.fm/live/267.m3u8",
-      "logo": "https://live.fanmingming.cn/tv/六安新闻综合.png",
-      "group": "安徽频道",
-      "latency_ms": null
-    },
-    {
       "name": "固镇新闻",
       "url": "http://www.guzhenm.com:7001/hls/hd-live.m3u8",
       "logo": "https://live.fanmingming.cn/tv/固镇新闻.png",
-      "group": "安徽频道",
-      "latency_ms": null
-    },
-    {
-      "name": "安徽国际",
-      "url": "https://m.italkbbtv.com/live/6a3a3784260d0d240f66a62c",
-      "logo": "https://live.fanmingming.cn/tv/安徽国际.png",
       "group": "安徽频道",
       "latency_ms": null
     },
@@ -913,16 +836,16 @@
       "latency_ms": null
     },
     {
-      "name": "祁门综合",
-      "url": "http://zbbf2.ahbztv.com/live/416.m3u8?zanhd",
-      "logo": "https://live.fanmingming.cn/tv/祁门综合.png",
+      "name": "湖南国际频道",
+      "url": "http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4NTk5NjUzJnV1aWQ9ZjQ1OTAyMzBlYmRhNDY4YWE0Yzk4M2U3N2IxMTgxZjcmcz1mZGEyMzlkM2ExMWFjYjVlOGI0M2ZjODZlN2VhMDhkZiZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGJMPP360.m3u8",
+      "logo": "https://live.fanmingming.cn/tv/湖南国际频道.png",
       "group": "安徽频道",
       "latency_ms": null
     },
     {
-      "name": "铜陵新闻综合",
-      "url": "https://ls.qingting.fm/live/21303/64k.m3u8",
-      "logo": "https://live.fanmingming.cn/tv/铜陵新闻综合.png",
+      "name": "祁门综合",
+      "url": "http://zbbf2.ahbztv.com/live/416.m3u8?zanhd",
+      "logo": "https://live.fanmingming.cn/tv/祁门综合.png",
       "group": "安徽频道",
       "latency_ms": null
     },
@@ -962,15 +885,8 @@
       "latency_ms": null
     },
     {
-      "name": "南国都市4K",
-      "url": "https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de",
-      "logo": "https://live.fanmingming.cn/tv/南国都市4K.png",
-      "group": "广东频道",
-      "latency_ms": null
-    },
-    {
       "name": "广东体育",
-      "url": "http://r.jdshipin.com/LiYdg",
+      "url": "http://cdn2.163189.xyz/live/gdty/stream.m3u8",
       "logo": "https://live.fanmingming.cn/tv/广东体育.png",
       "group": "广东频道",
       "latency_ms": null
@@ -991,7 +907,7 @@
     },
     {
       "name": "广东珠江",
-      "url": "http://r.jdshipin.com/sE5vO",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/gdzja.m3u8?auth=testpub",
       "logo": "https://live.fanmingming.cn/tv/广东珠江.png",
       "group": "广东频道",
       "latency_ms": null
@@ -1014,62 +930,6 @@
       "name": "广州综合",
       "url": "http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8",
       "logo": "https://live.fanmingming.cn/tv/广州综合.png",
-      "group": "广东频道",
-      "latency_ms": null
-    },
-    {
-      "name": "龙华偶像",
-      "url": "https://cdn8.163189.xyz/live/lhox/stream.m3u8",
-      "logo": "https://live.fanmingming.cn/tv/龙华偶像.png",
-      "group": "广东频道",
-      "latency_ms": null
-    },
-    {
-      "name": "龙华卡通",
-      "url": "https://cdn8.163189.xyz/live/lhkt/stream.m3u8",
-      "logo": "https://live.fanmingming.cn/tv/龙华卡通.png",
-      "group": "广东频道",
-      "latency_ms": null
-    },
-    {
-      "name": "龙华戏剧",
-      "url": "https://cdn8.163189.xyz/live/lhxj/stream.m3u8",
-      "logo": "https://live.fanmingming.cn/tv/龙华戏剧.png",
-      "group": "广东频道",
-      "latency_ms": null
-    },
-    {
-      "name": "龙华日韩",
-      "url": "https://cdn8.163189.xyz/live/lhrh/stream.m3u8",
-      "logo": "https://live.fanmingming.cn/tv/龙华日韩.png",
-      "group": "广东频道",
-      "latency_ms": null
-    },
-    {
-      "name": "龙华洋片",
-      "url": "https://cdn8.163189.xyz/live/lhyp/stream.m3u8",
-      "logo": "https://live.fanmingming.cn/tv/龙华洋片.png",
-      "group": "广东频道",
-      "latency_ms": null
-    },
-    {
-      "name": "龙华电影",
-      "url": "http://iptv.4666888.xyz/iptv2A.php?id=45",
-      "logo": "https://live.fanmingming.cn/tv/龙华电影.png",
-      "group": "广东频道",
-      "latency_ms": null
-    },
-    {
-      "name": "龙华经典",
-      "url": "https://cdn8.163189.xyz/live/lhjd/stream.m3u8",
-      "logo": "https://live.fanmingming.cn/tv/龙华经典.png",
-      "group": "广东频道",
-      "latency_ms": null
-    },
-    {
-      "name": "龙门飞甲",
-      "url": "http://jsmov2.a.yximgs.com/bs3/video-hls/5203346449046555193_hlsb.m3u8",
-      "logo": "https://live.fanmingming.cn/tv/龙门飞甲.png",
       "group": "广东频道",
       "latency_ms": null
     },
@@ -1099,13 +959,6 @@
       "url": "http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8",
       "logo": "https://live.fanmingming.cn/tv/象山综合.png",
       "group": "广西频道",
-      "latency_ms": null
-    },
-    {
-      "name": "兵团五师双河新闻综合",
-      "url": "http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?fbl=",
-      "logo": "https://live.fanmingming.cn/tv/兵团五师双河新闻综合.png",
-      "group": "新疆频道",
       "latency_ms": null
     },
     {
@@ -1305,13 +1158,6 @@
       "latency_ms": null
     },
     {
-      "name": "河南民生",
-      "url": "http://www.lwfz.fun:8800/rtp/239.16.20.165:11650",
-      "logo": "https://live.fanmingming.cn/tv/河南民生.png",
-      "group": "河南频道",
-      "latency_ms": null
-    },
-    {
       "name": "河南法治",
       "url": "http://1.94.31.214/php/hntv.php?id=hmfz",
       "logo": "https://live.fanmingming.cn/tv/河南法治.png",
@@ -1337,20 +1183,6 @@
       "url": "https://live.metshop.top/huya/23749096",
       "logo": "https://live.fanmingming.cn/tv/精灵宝可梦.png",
       "group": "河南频道",
-      "latency_ms": null
-    },
-    {
-      "name": "上虞文化影院",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8",
-      "logo": "https://live.fanmingming.cn/tv/上虞文化影院.png",
-      "group": "浙江频道",
-      "latency_ms": null
-    },
-    {
-      "name": "上虞新商都",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8",
-      "logo": "https://live.fanmingming.cn/tv/上虞新商都.png",
-      "group": "浙江频道",
       "latency_ms": null
     },
     {
@@ -1397,14 +1229,14 @@
     },
     {
       "name": "余姚新闻综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?cWlkPSZzPTg3OWMwYmMyZDMzYTFhZGY3NDQxMjgyYTg1MmUzNTY0JmVzPTE3MDY2Nzc4NzMmdXVpZD0yMjdiY2MzNGNiNGY0MThlYjRiY2IxYzcwNmZjODNkMS02NzQ3NDY2NyZ2PTImYXM9MCZjZG5leF9pZD10eF9waG9uZV9saXZl",
       "logo": "https://live.fanmingming.cn/tv/余姚新闻综合.png",
       "group": "浙江频道",
       "latency_ms": null
     },
     {
       "name": "余姚综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?zzhed",
       "logo": "https://live.fanmingming.cn/tv/余姚综合.png",
       "group": "浙江频道",
       "latency_ms": null
@@ -1418,7 +1250,7 @@
     },
     {
       "name": "余杭综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?zzhed",
       "logo": "https://live.fanmingming.cn/tv/余杭综合.png",
       "group": "浙江频道",
       "latency_ms": null
@@ -1467,14 +1299,14 @@
     },
     {
       "name": "庆元综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed?",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8",
       "logo": "https://live.fanmingming.cn/tv/庆元综合.png",
       "group": "浙江频道",
       "latency_ms": null
     },
     {
       "name": "开化国家公园",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8zzhed#http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8",
       "logo": "https://live.fanmingming.cn/tv/开化国家公园.png",
       "group": "浙江频道",
       "latency_ms": null
@@ -1502,7 +1334,7 @@
     },
     {
       "name": "文成综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed?",
       "logo": "https://live.fanmingming.cn/tv/文成综合.png",
       "group": "浙江频道",
       "latency_ms": null
@@ -1530,7 +1362,7 @@
     },
     {
       "name": "松阳综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8?zzhed?",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8",
       "logo": "https://live.fanmingming.cn/tv/松阳综合.png",
       "group": "浙江频道",
       "latency_ms": null
@@ -1543,15 +1375,8 @@
       "latency_ms": null
     },
     {
-      "name": "永嘉新闻综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8",
-      "logo": "https://live.fanmingming.cn/tv/永嘉新闻综合.png",
-      "group": "浙江频道",
-      "latency_ms": null
-    },
-    {
       "name": "洞头综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8?zzhed?",
       "logo": "https://live.fanmingming.cn/tv/洞头综合.png",
       "group": "浙江频道",
       "latency_ms": null
@@ -1572,7 +1397,7 @@
     },
     {
       "name": "浙江少儿",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?",
       "logo": "https://live.fanmingming.cn/tv/浙江少儿.png",
       "group": "浙江频道",
       "latency_ms": null
@@ -1600,7 +1425,7 @@
     },
     {
       "name": "浙江数码时代",
-      "url": "http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8?zzhed",
       "logo": "https://live.fanmingming.cn/tv/浙江数码时代.png",
       "group": "浙江频道",
       "latency_ms": null
@@ -1627,15 +1452,8 @@
       "latency_ms": null
     },
     {
-      "name": "浙江留学",
-      "url": "http://ali-vl.cztv.com/channels/lantian/channel009/360p.m3u8",
-      "logo": "https://live.fanmingming.cn/tv/浙江留学.png",
-      "group": "浙江频道",
-      "latency_ms": null
-    },
-    {
       "name": "浙江经济",
-      "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/720p.m3u8",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
       "logo": "https://live.fanmingming.cn/tv/浙江经济.png",
       "group": "浙江频道",
       "latency_ms": null
@@ -1656,7 +1474,7 @@
     },
     {
       "name": "浙江钱江",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?",
       "logo": "https://live.fanmingming.cn/tv/浙江钱江.png",
       "group": "浙江频道",
       "latency_ms": null
@@ -1672,6 +1490,13 @@
       "name": "海宁新闻综合",
       "url": "https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8",
       "logo": "https://live.fanmingming.cn/tv/海宁新闻综合.png",
+      "group": "浙江频道",
+      "latency_ms": null
+    },
+    {
+      "name": "湖南经视",
+      "url": "http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4NTk5NjI5JnV1aWQ9NmNlZGQ0MDFjNDc4NGFjOGFiMTUxMTZjOTk1YmJmMDMmcz1kZGY4MDdiYzJmZmM1M2RmMDc0MzZlMTE0NDZhOThjYiZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNJSMPP360.m3u8",
+      "logo": "https://live.fanmingming.cn/tv/湖南经视.png",
       "group": "浙江频道",
       "latency_ms": null
     },
@@ -1796,7 +1621,7 @@
     },
     {
       "name": "凤凰中文",
-      "url": "http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv",
+      "url": "http://r.jdshipin.com/cCCzW",
       "logo": "https://live.fanmingming.cn/tv/凤凰中文.png",
       "group": "湖南频道",
       "latency_ms": null
@@ -1809,23 +1634,9 @@
       "latency_ms": null
     },
     {
-      "name": "凤凰资讯台",
-      "url": "http://php.jdshipin.com/TVOD/iptv.php?id=fhzx",
-      "logo": "https://live.fanmingming.cn/tv/凤凰资讯台.png",
-      "group": "湖南频道",
-      "latency_ms": null
-    },
-    {
       "name": "凤凰香港",
       "url": "http://r.jdshipin.com/yDoTN",
       "logo": "https://live.fanmingming.cn/tv/凤凰香港.png",
-      "group": "湖南频道",
-      "latency_ms": null
-    },
-    {
-      "name": "凤凰香港台",
-      "url": "http://php.jdshipin.com/TVOD/iptv.php?id=fhhk",
-      "logo": "https://live.fanmingming.cn/tv/凤凰香港台.png",
       "group": "湖南频道",
       "latency_ms": null
     },
@@ -1900,13 +1711,6 @@
       "latency_ms": null
     },
     {
-      "name": "末日电影合集",
-      "url": "https://live.metshop.top/yy/1354889019",
-      "logo": "https://live.fanmingming.cn/tv/末日电影合集.png",
-      "group": "湖南频道",
-      "latency_ms": null
-    },
-    {
       "name": "李连杰电影",
       "url": "https://live.metshop.top/huya/11342390",
       "logo": "https://live.fanmingming.cn/tv/李连杰电影.png",
@@ -1949,6 +1753,13 @@
       "latency_ms": null
     },
     {
+      "name": "湖南娱乐频道",
+      "url": "http://phonehw.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWh3X3Bob25lJmVzPTE3OTg1OTk2MjEmdXVpZD1lNjk0MDM1MmU0Nzk0OWExOTczMTkxNDdiM2VlNDlkYSZzPTY3N2ZhODg3YmE3MTYxNTVjNjBlNGRkZDEwNzA3YmJkJnVpZD0mbmR2PWlvcy02LjUuMCZ2PTImYXM9MCZfY2FyQ29kZT0w/HNYLMPP360.m3u8",
+      "logo": "https://live.fanmingming.cn/tv/湖南娱乐频道.png",
+      "group": "湖南频道",
+      "latency_ms": null
+    },
+    {
       "name": "湖南爱晚",
       "url": "http://php.jdshipin.com:8880/iptv.php?id=hngg",
       "logo": "https://live.fanmingming.cn/tv/湖南爱晚.png",
@@ -1959,6 +1770,20 @@
       "name": "湖南电影",
       "url": "http://php.jdshipin.com:8880/iptv.php",
       "logo": "https://live.fanmingming.cn/tv/湖南电影.png",
+      "group": "湖南频道",
+      "latency_ms": null
+    },
+    {
+      "name": "湖南电视剧",
+      "url": "http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1xcV9waG9uZV9saXZlJmVzPTE3OTg1OTk2NjEmdXVpZD04NDk2Y2MwNDg5MWE0YzZkOTBiOGQxYzdiZTI5ZjgwZSZzPWRmZDkyYWYwNjBhMmJiOTc0MDhmZmU5OWQxZWM3ODlmJnVpZD0mbmR2PWlvcy02LjUuMCZ2PTImYXM9MCZfY2FyQ29kZT0w/HNDSJMPP360.m3u8",
+      "logo": "https://live.fanmingming.cn/tv/湖南电视剧.png",
+      "group": "湖南频道",
+      "latency_ms": null
+    },
+    {
+      "name": "湖南都市",
+      "url": "http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4NTk5NjEzJnV1aWQ9NTk2NDBjNWU3ZTAyNDY5NWIzNDcxYjQ5YzZjM2RlYjQmcz0yNDk3Mjg3YmI1ZjllYzg4M2U1NmRiMWFmZDQ1MzhjYSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNDSMPP360.m3u8",
+      "logo": "https://live.fanmingming.cn/tv/湖南都市.png",
       "group": "湖南频道",
       "latency_ms": null
     },
@@ -1998,135 +1823,9 @@
       "latency_ms": null
     },
     {
-      "name": "电影丧尸片",
-      "url": "http://live.metshop.top/huya/21059578?cdn=alicdn",
-      "logo": "https://live.fanmingming.cn/tv/电影丧尸片.png",
-      "group": "湖南频道",
-      "latency_ms": null
-    },
-    {
-      "name": "电影八点档",
-      "url": "http://live.metshop.top/huya/880261?cdn=alicdn",
-      "logo": "https://live.fanmingming.cn/tv/电影八点档.png",
-      "group": "湖南频道",
-      "latency_ms": null
-    },
-    {
-      "name": "电影刘德华",
-      "url": "http://live.metshop.top/huya/11342424?cdn=alicdn",
-      "logo": "https://live.fanmingming.cn/tv/电影刘德华.png",
-      "group": "湖南频道",
-      "latency_ms": null
-    },
-    {
-      "name": "电影功夫片",
-      "url": "http://live.metshop.top/huya/11352941?cdn=alicdn",
-      "logo": "https://live.fanmingming.cn/tv/电影功夫片.png",
-      "group": "湖南频道",
-      "latency_ms": null
-    },
-    {
-      "name": "电影动作电影",
-      "url": "http://live.metshop.top/huya/11602077?cdn=alicdn",
-      "logo": "https://live.fanmingming.cn/tv/电影动作电影.png",
-      "group": "湖南频道",
-      "latency_ms": null
-    },
-    {
-      "name": "电影周星星",
-      "url": "http://live.metshop.top/huya/11336587?cdn=alicdn",
-      "logo": "https://live.fanmingming.cn/tv/电影周星星.png",
-      "group": "湖南频道",
-      "latency_ms": null
-    },
-    {
-      "name": "电影喜剧专场",
-      "url": "http://live.metshop.top/huya/11602044?cdn=alicdn",
-      "logo": "https://live.fanmingming.cn/tv/电影喜剧专场.png",
-      "group": "湖南频道",
-      "latency_ms": null
-    },
-    {
-      "name": "电影嫣然影厅",
-      "url": "http://live.metshop.top/huya/11601977?cdn=alicdn",
-      "logo": "https://live.fanmingming.cn/tv/电影嫣然影厅.png",
-      "group": "湖南频道",
-      "latency_ms": null
-    },
-    {
-      "name": "电影战争片",
-      "url": "http://live.metshop.top/huya/21059574?cdn=alicdn",
-      "logo": "https://live.fanmingming.cn/tv/电影战争片.png",
-      "group": "湖南频道",
-      "latency_ms": null
-    },
-    {
-      "name": "电影搞笑喜剧",
-      "url": "http://live.metshop.top/huya/11342423?cdn=alicdn",
-      "logo": "https://live.fanmingming.cn/tv/电影搞笑喜剧.png",
-      "group": "湖南频道",
-      "latency_ms": null
-    },
-    {
-      "name": "电影梁家辉",
-      "url": "http://live.metshop.top/huya/11342429?cdn=alicdn",
-      "logo": "https://live.fanmingming.cn/tv/电影梁家辉.png",
-      "group": "湖南频道",
-      "latency_ms": null
-    },
-    {
-      "name": "电影犯罪片",
-      "url": "http://live.metshop.top/huya/11352974?cdn=alicdn",
-      "logo": "https://live.fanmingming.cn/tv/电影犯罪片.png",
-      "group": "湖南频道",
-      "latency_ms": null
-    },
-    {
-      "name": "电影蜘蛛侠",
-      "url": "http://live.metshop.top/huya/21059599?cdn=alicdn",
-      "logo": "https://live.fanmingming.cn/tv/电影蜘蛛侠.png",
-      "group": "湖南频道",
-      "latency_ms": null
-    },
-    {
-      "name": "电影谍战",
-      "url": "http://live.metshop.top/huya/21059585?cdn=alicdn",
-      "logo": "https://live.fanmingming.cn/tv/电影谍战.png",
-      "group": "湖南频道",
-      "latency_ms": null
-    },
-    {
-      "name": "电影谍战片",
-      "url": "http://live.metshop.top/huya/21059587?cdn=alicdn",
-      "logo": "https://live.fanmingming.cn/tv/电影谍战片.png",
-      "group": "湖南频道",
-      "latency_ms": null
-    },
-    {
-      "name": "电影贺岁",
-      "url": "http://live.metshop.top/huya/11601971?cdn=alicdn",
-      "logo": "https://live.fanmingming.cn/tv/电影贺岁.png",
-      "group": "湖南频道",
-      "latency_ms": null
-    },
-    {
-      "name": "电影高分动作",
-      "url": "http://live.metshop.top/huya/11352884?cdn=alicdn",
-      "logo": "https://live.fanmingming.cn/tv/电影高分动作.png",
-      "group": "湖南频道",
-      "latency_ms": null
-    },
-    {
       "name": "罪犯电影",
       "url": "https://live.metshop.top/huya/11352962",
       "logo": "https://live.fanmingming.cn/tv/罪犯电影.png",
-      "group": "湖南频道",
-      "latency_ms": null
-    },
-    {
-      "name": "美亚电影",
-      "url": "http://iptv.4666888.xyz/iptv2A.php?id=30",
-      "logo": "https://live.fanmingming.cn/tv/美亚电影.png",
       "group": "湖南频道",
       "latency_ms": null
     },
@@ -2145,16 +1844,9 @@
       "latency_ms": null
     },
     {
-      "name": "韩国电影1",
-      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=595",
-      "logo": "https://live.fanmingming.cn/tv/韩国电影1.png",
-      "group": "湖南频道",
-      "latency_ms": null
-    },
-    {
-      "name": "韩国电影2",
-      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=743",
-      "logo": "https://live.fanmingming.cn/tv/韩国电影2.png",
+      "name": "长沙新闻频道",
+      "url": "http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4NTk5NjcwJnV1aWQ9YmZjMThmYmMyMDI4NGE1OTk5MzdlNTUxMTdiOWQ0ZjImcz1kMWE3NDNkNDU2YTM3YWU2ZDMzZjEzMWQ0ZTRiYmU3YyZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/CSXWMPP360.m3u8",
+      "logo": "https://live.fanmingming.cn/tv/长沙新闻频道.png",
       "group": "湖南频道",
       "latency_ms": null
     },
@@ -2244,7 +1936,7 @@
     },
     {
       "name": "云霄综合",
-      "url": "http://live.zzyxxw.com:85/live/xwzh.m3u8",
+      "url": "https://live.zzyxxw.com:2443/live/xwzh.m3u8",
       "logo": "https://live.fanmingming.cn/tv/云霄综合.png",
       "group": "福建频道",
       "latency_ms": null
@@ -2257,9 +1949,9 @@
       "latency_ms": null
     },
     {
-      "name": "福建公共",
-      "url": "https://live.264788.xyz/channel/fujianxiangcungonggong?streamid=1cf7fc3a8f6d160c33b43c2f9507a0cc&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-      "logo": "https://live.fanmingming.cn/tv/福建公共.png",
+      "name": "福州生活",
+      "url": "http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8",
+      "logo": "https://live.fanmingming.cn/tv/福州生活.png",
       "group": "福建频道",
       "latency_ms": null
     },
@@ -2271,24 +1963,10 @@
       "latency_ms": null
     },
     {
-      "name": "福建旅游",
-      "url": "https://live.264788.xyz/channel/fujianlvyou?streamid=599c11c8b284751261b165f4d5765b36&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-      "logo": "https://live.fanmingming.cn/tv/福建旅游.png",
-      "group": "福建频道",
-      "latency_ms": null
-    },
-    {
       "name": "福建经济",
       "url": "http://satellitepull.cnr.cn/live/wx32fjdnjjgb/playlist.m3u8",
       "logo": "https://live.fanmingming.cn/tv/福建经济.png",
       "group": "福建频道",
-      "latency_ms": null
-    },
-    {
-      "name": "辽宁体育",
-      "url": "http://dassby.qqff.top:99/live/辽宁体育/index.m3u8",
-      "logo": "https://live.fanmingming.cn/tv/辽宁体育.png",
-      "group": "辽宁频道",
       "latency_ms": null
     },
     {
@@ -2302,13 +1980,6 @@
       "name": "辽宁北方",
       "url": "http://120.76.248.139/live/bfgd/4200000071.m3u8",
       "logo": "https://live.fanmingming.cn/tv/辽宁北方.png",
-      "group": "辽宁频道",
-      "latency_ms": null
-    },
-    {
-      "name": "辽宁影视",
-      "url": "http://dassby.qqff.top:99/live/辽宁影视剧/index.m3u8",
-      "logo": "https://live.fanmingming.cn/tv/辽宁影视.png",
       "group": "辽宁频道",
       "latency_ms": null
     },
@@ -2335,15 +2006,8 @@
     },
     {
       "name": "辽宁经济",
-      "url": "http://120.76.248.139/live/bfgd/4200000480.m3u8",
+      "url": "http://120.76.248.139/live/bfgd/4200000076.m3u8",
       "logo": "https://live.fanmingming.cn/tv/辽宁经济.png",
-      "group": "辽宁频道",
-      "latency_ms": null
-    },
-    {
-      "name": "辽宁青少",
-      "url": "http://dassby.qqff.top:99/live/辽宁教育青少/index.m3u8",
-      "logo": "https://live.fanmingming.cn/tv/辽宁青少.png",
       "group": "辽宁频道",
       "latency_ms": null
     },
@@ -2351,6 +2015,13 @@
       "name": "江津新闻",
       "url": "http://222.179.155.21:1935/ch1.m3u8?zzhongqd",
       "logo": "https://live.fanmingming.cn/tv/江津新闻.png",
+      "group": "重庆频道",
+      "latency_ms": null
+    },
+    {
+      "name": "璧山综合",
+      "url": "http://222.179.42.129:8181/hls1.m3u8",
+      "logo": "https://live.fanmingming.cn/tv/璧山综合.png",
       "group": "重庆频道",
       "latency_ms": null
     },
@@ -2383,29 +2054,8 @@
       "latency_ms": null
     },
     {
-      "name": "黑龙江少儿",
-      "url": "https://ls.qingting.fm/live/4972/64k.m3u8",
-      "logo": "https://live.fanmingming.cn/tv/黑龙江少儿.png",
-      "group": "黑龙江频道",
-      "latency_ms": null
-    },
-    {
-      "name": "黑龙江新闻",
-      "url": "https://ls.qingting.fm/live/4974/64k.m3u8",
-      "logo": "https://live.fanmingming.cn/tv/黑龙江新闻.png",
-      "group": "黑龙江频道",
-      "latency_ms": null
-    },
-    {
-      "name": "HOY78",
-      "url": "http://cdn.163189.xyz/live/hoy/stream.m3u8",
-      "logo": "https://live.fanmingming.cn/tv/HOY78.png",
-      "group": "港澳台频道",
-      "latency_ms": null
-    },
-    {
       "name": "HOY TV",
-      "url": "http://php.jdshipin.com/TVOD/iptv.php?id=hoytv",
+      "url": "http://r.jdshipin.com/sFw4S",
       "logo": "https://live.fanmingming.cn/tv/HOY TV.png",
       "group": "港澳台频道",
       "latency_ms": null
@@ -2425,16 +2075,23 @@
       "latency_ms": null
     },
     {
-      "name": "TVB翡翠台 1080P",
-      "url": "http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct3",
-      "logo": "https://live.fanmingming.cn/tv/TVB翡翠台 1080P.png",
+      "name": "TVBS新闻台",
+      "url": "http://61.221.215.25:8800/hls/9/index.m3u8",
+      "logo": "https://live.fanmingming.cn/tv/TVBS新闻台.png",
       "group": "港澳台频道",
       "latency_ms": null
     },
     {
       "name": "Viutv",
-      "url": "http://r.jdshipin.com/vSJvl",
+      "url": "http://r.jdshipin.com/TcKr2",
       "logo": "https://live.fanmingming.cn/tv/Viutv.png",
+      "group": "港澳台频道",
+      "latency_ms": null
+    },
+    {
+      "name": "三立戏剧",
+      "url": "http://61.221.215.25:8800/hls/41/index.m3u8",
+      "logo": "https://live.fanmingming.cn/tv/三立戏剧.png",
       "group": "港澳台频道",
       "latency_ms": null
     },
@@ -2449,6 +2106,13 @@
       "name": "东森超视",
       "url": "http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8",
       "logo": "https://live.fanmingming.cn/tv/东森超视.png",
+      "group": "港澳台频道",
+      "latency_ms": null
+    },
+    {
+      "name": "八大戏剧台",
+      "url": "http://61.221.215.25:8800/hls/39/index.m3u8",
+      "logo": "https://live.fanmingming.cn/tv/八大戏剧台.png",
       "group": "港澳台频道",
       "latency_ms": null
     },
@@ -2488,23 +2152,9 @@
       "latency_ms": null
     },
     {
-      "name": "无线新闻台",
-      "url": "http://php.jdshipin.com/TVOD/iptv.php?id=wxxw",
-      "logo": "https://live.fanmingming.cn/tv/无线新闻台.png",
-      "group": "港澳台频道",
-      "latency_ms": null
-    },
-    {
       "name": "明珠台",
-      "url": "http://iptv.4666888.xyz/iptv2A.php?id=29",
+      "url": "http://r.jdshipin.com/ZQ4kN",
       "logo": "https://live.fanmingming.cn/tv/明珠台.png",
-      "group": "港澳台频道",
-      "latency_ms": null
-    },
-    {
-      "name": "有线新闻",
-      "url": "http://iptv.4666888.xyz/iptv2A.php?id=31",
-      "logo": "https://live.fanmingming.cn/tv/有线新闻.png",
       "group": "港澳台频道",
       "latency_ms": null
     },
@@ -2523,23 +2173,16 @@
       "latency_ms": null
     },
     {
+      "name": "纬来精采",
+      "url": "http://61.221.215.25:8800/hls/48/index.m3u8",
+      "logo": "https://live.fanmingming.cn/tv/纬来精采.png",
+      "group": "港澳台频道",
+      "latency_ms": null
+    },
+    {
       "name": "翡翠台",
       "url": "http://r.jdshipin.com/GeWKr",
       "logo": "https://live.fanmingming.cn/tv/翡翠台.png",
-      "group": "港澳台频道",
-      "latency_ms": null
-    },
-    {
-      "name": "翡翠台4K",
-      "url": "http://cdn6.163189.xyz/163189/fct4k",
-      "logo": "https://live.fanmingming.cn/tv/翡翠台4K.png",
-      "group": "港澳台频道",
-      "latency_ms": null
-    },
-    {
-      "name": "翡翠台北美版",
-      "url": "http://php.jdshipin.com:8880/TVOD/iptv.php?id=j1",
-      "logo": "https://live.fanmingming.cn/tv/翡翠台北美版.png",
       "group": "港澳台频道",
       "latency_ms": null
     },
@@ -2558,17 +2201,17 @@
       "latency_ms": null
     },
     {
-      "name": "笑傲江湖",
-      "url": "https://live.metshop.top/huya/26355790",
-      "logo": "https://live.fanmingming.cn/tv/笑傲江湖.png",
+      "name": "永夜星河",
+      "url": "https://live.metshop.top/huya/23734169",
+      "logo": "https://live.fanmingming.cn/tv/永夜星河.png",
       "group": "文旅频道",
       "latency_ms": null
     },
     {
-      "name": "TVB娱乐新闻台",
-      "url": "http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw",
-      "logo": "https://live.fanmingming.cn/tv/TVB娱乐新闻台.png",
-      "group": "新闻频道",
+      "name": "笑傲江湖",
+      "url": "https://live.metshop.top/huya/26355790",
+      "logo": "https://live.fanmingming.cn/tv/笑傲江湖.png",
+      "group": "文旅频道",
       "latency_ms": null
     },
     {
@@ -2586,15 +2229,15 @@
       "latency_ms": null
     },
     {
-      "name": "澳门体育",
-      "url": "http://cdn6.163189.xyz/163189/amty",
-      "logo": "https://live.fanmingming.cn/tv/澳门体育.png",
+      "name": "五星体育",
+      "url": "http://8.138.7.223/tv/shtv.php?id=wxty",
+      "logo": "https://live.fanmingming.cn/tv/五星体育.png",
       "group": "体育频道",
       "latency_ms": null
     },
     {
       "name": "精品体育",
-      "url": "https://epg.pw/stream/866a097a0907c9832440f8df38272dd555abf05200dfbafcc137e214c9b30ca7.m3u8",
+      "url": "https://epg.pw/stream/f7556eccd4ae06b0c2991fdc7a4f8388496559f728cc82459a8e50346040e226.m3u8",
       "logo": "https://live.fanmingming.cn/tv/精品体育.png",
       "group": "体育频道",
       "latency_ms": null
@@ -2621,16 +2264,9 @@
       "latency_ms": null
     },
     {
-      "name": "华语影视",
-      "url": "http://www.goodiptv.club/douyu/3928",
-      "logo": "https://live.fanmingming.cn/tv/华语影视.png",
-      "group": "影视频道",
-      "latency_ms": null
-    },
-    {
-      "name": "古装武侠",
-      "url": "http://www.goodiptv.club/douyu/2793084",
-      "logo": "https://live.fanmingming.cn/tv/古装武侠.png",
+      "name": "宇宙科幻合集",
+      "url": "https://live.metshop.top/huya/11342428",
+      "logo": "https://live.fanmingming.cn/tv/宇宙科幻合集.png",
       "group": "影视频道",
       "latency_ms": null
     },
@@ -2642,27 +2278,6 @@
       "latency_ms": null
     },
     {
-      "name": "斗鱼港剧",
-      "url": "http://www.goodiptv.club/douyu/5061550",
-      "logo": "https://live.fanmingming.cn/tv/斗鱼港剧.png",
-      "group": "影视频道",
-      "latency_ms": null
-    },
-    {
-      "name": "橙记港剧",
-      "url": "http://www.goodiptv.club/douyu/4549169",
-      "logo": "https://live.fanmingming.cn/tv/橙记港剧.png",
-      "group": "影视频道",
-      "latency_ms": null
-    },
-    {
-      "name": "热门港剧",
-      "url": "http://www.goodiptv.club/douyu/5522351",
-      "logo": "https://live.fanmingming.cn/tv/热门港剧.png",
-      "group": "影视频道",
-      "latency_ms": null
-    },
-    {
       "name": "第一剧场",
       "url": "http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub",
       "logo": "https://live.fanmingming.cn/tv/第一剧场.png",
@@ -2670,16 +2285,9 @@
       "latency_ms": null
     },
     {
-      "name": "经典剧集",
-      "url": "http://www.goodiptv.club/douyu/6863367",
-      "logo": "https://live.fanmingming.cn/tv/经典剧集.png",
-      "group": "影视频道",
-      "latency_ms": null
-    },
-    {
-      "name": "贝爷求生",
-      "url": "http://www.goodiptv.club/douyu/9661369",
-      "logo": "https://live.fanmingming.cn/tv/贝爷求生.png",
+      "name": "金庸武侠",
+      "url": "https://live.metshop.top/huya/11342435",
+      "logo": "https://live.fanmingming.cn/tv/金庸武侠.png",
       "group": "影视频道",
       "latency_ms": null
     },
@@ -2712,9 +2320,23 @@
       "latency_ms": null
     },
     {
+      "name": "喜羊羊与灰太狼",
+      "url": "https://live.metshop.top/huya/23865080",
+      "logo": "https://live.fanmingming.cn/tv/喜羊羊与灰太狼.png",
+      "group": "少儿动漫",
+      "latency_ms": null
+    },
+    {
       "name": "海绵宝宝",
       "url": "https://live.metshop.top/douyu/3949681",
       "logo": "https://live.fanmingming.cn/tv/海绵宝宝.png",
+      "group": "少儿动漫",
+      "latency_ms": null
+    },
+    {
+      "name": "灌篮高手",
+      "url": "https://live.metshop.top/yy/1382735626",
+      "logo": "https://live.fanmingming.cn/tv/灌篮高手.png",
       "group": "少儿动漫",
       "latency_ms": null
     },
@@ -2733,6 +2355,13 @@
       "latency_ms": null
     },
     {
+      "name": "音乐欣赏",
+      "url": "http://61.221.215.25:8800/hls/49/index.m3u8",
+      "logo": "https://live.fanmingming.cn/tv/音乐欣赏.png",
+      "group": "音乐频道",
+      "latency_ms": null
+    },
+    {
       "name": "音乐现场",
       "url": "https://satellitepull.cnr.cn/live/wx32nmgyygb/playlist.m3u8",
       "logo": "https://live.fanmingming.cn/tv/音乐现场.png",
@@ -2744,13 +2373,6 @@
       "url": "http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub",
       "logo": "https://live.fanmingming.cn/tv/风云音乐.png",
       "group": "音乐频道",
-      "latency_ms": null
-    },
-    {
-      "name": "澳门综艺",
-      "url": "http://cdn6.163189.xyz/163189/amzy",
-      "logo": "https://live.fanmingming.cn/tv/澳门综艺.png",
-      "group": "戏曲综艺",
       "latency_ms": null
     },
     {
@@ -2771,6 +2393,13 @@
       "name": "1988年春晚",
       "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5216575810935394655_hlsb.m3u8",
       "logo": "https://live.fanmingming.cn/tv/1988年春晚.png",
+      "group": "其他频道",
+      "latency_ms": null
+    },
+    {
+      "name": "1989年春晚",
+      "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5194620763762726260_hlsb.m3u8",
+      "logo": "https://live.fanmingming.cn/tv/1989年春晚.png",
       "group": "其他频道",
       "latency_ms": null
     },
@@ -2894,16 +2523,9 @@
       "latency_ms": null
     },
     {
-      "name": "Arirang",
-      "url": "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8",
-      "logo": "https://live.fanmingming.cn/tv/Arirang.png",
-      "group": "其他频道",
-      "latency_ms": null
-    },
-    {
-      "name": "Astro AOD",
-      "url": "http://php.jdshipin.com/TVOD/iptv.php?id=aod",
-      "logo": "https://live.fanmingming.cn/tv/Astro AOD.png",
+      "name": "2019年春晚",
+      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/06/16/BMjAyMzAxMDYxNjMxMTRfNDAzMDAxOTlfOTI4OTY2ODE2MTBfMF8z_b_B11a778e34390a21de42d407e94f45b91.mp4",
+      "logo": "https://live.fanmingming.cn/tv/2019年春晚.png",
       "group": "其他频道",
       "latency_ms": null
     },
@@ -2911,13 +2533,6 @@
       "name": "Beautiful Life TV",
       "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8",
       "logo": "https://live.fanmingming.cn/tv/Beautiful Life TV.png",
-      "group": "其他频道",
-      "latency_ms": null
-    },
-    {
-      "name": "CBC News",
-      "url": "https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991276",
-      "logo": "https://live.fanmingming.cn/tv/CBC News.png",
       "group": "其他频道",
       "latency_ms": null
     },
@@ -2930,15 +2545,8 @@
     },
     {
       "name": "CETV-3",
-      "url": "http://107.150.60.122/live/cetv3.m3u8",
+      "url": "http://198.204.228.26/live/cetv3.m3u8",
       "logo": "https://live.fanmingming.cn/tv/CETV-3.png",
-      "group": "其他频道",
-      "latency_ms": null
-    },
-    {
-      "name": "CNA",
-      "url": "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8",
-      "logo": "https://live.fanmingming.cn/tv/CNA.png",
       "group": "其他频道",
       "latency_ms": null
     },
@@ -2985,6 +2593,20 @@
       "latency_ms": null
     },
     {
+      "name": "Good",
+      "url": "https://live.streamingfast.net/osmflivech1.m3u8",
+      "logo": "https://live.fanmingming.cn/tv/Good.png",
+      "group": "其他频道",
+      "latency_ms": null
+    },
+    {
+      "name": "Good 2",
+      "url": "https://live.streamingfast.net/osmflivech2.m3u8",
+      "logo": "https://live.fanmingming.cn/tv/Good 2.png",
+      "group": "其他频道",
+      "latency_ms": null
+    },
+    {
       "name": "JP1",
       "url": "https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV15.m3u8",
       "logo": "https://live.fanmingming.cn/tv/JP1.png",
@@ -3013,13 +2635,6 @@
       "latency_ms": null
     },
     {
-      "name": "NOW NEWS",
-      "url": "http://cdn.163189.xyz/163189/now",
-      "logo": "https://live.fanmingming.cn/tv/NOW NEWS.png",
-      "group": "其他频道",
-      "latency_ms": null
-    },
-    {
       "name": "NU",
       "url": "https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV10.m3u8",
       "logo": "https://live.fanmingming.cn/tv/NU.png",
@@ -3034,16 +2649,9 @@
       "latency_ms": null
     },
     {
-      "name": "RTHK31",
-      "url": "http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk31",
-      "logo": "https://live.fanmingming.cn/tv/RTHK31.png",
-      "group": "其他频道",
-      "latency_ms": null
-    },
-    {
-      "name": "RTHK32",
-      "url": "http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk32",
-      "logo": "https://live.fanmingming.cn/tv/RTHK32.png",
+      "name": "Supreme Master TV",
+      "url": "https://lbs-us1.suprememastertv.com/720p.m3u8",
+      "logo": "https://live.fanmingming.cn/tv/Supreme Master TV.png",
       "group": "其他频道",
       "latency_ms": null
     },
@@ -3055,23 +2663,9 @@
       "latency_ms": null
     },
     {
-      "name": "TVB News",
-      "url": "http://r.jdshipin.com/CkuBd",
-      "logo": "https://live.fanmingming.cn/tv/TVB News.png",
-      "group": "其他频道",
-      "latency_ms": null
-    },
-    {
       "name": "TVB Plus",
       "url": "http://r.jdshipin.com/Nr5jq",
       "logo": "https://live.fanmingming.cn/tv/TVB Plus.png",
-      "group": "其他频道",
-      "latency_ms": null
-    },
-    {
-      "name": "WionNews",
-      "url": "https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8",
-      "logo": "https://live.fanmingming.cn/tv/WionNews.png",
       "group": "其他频道",
       "latency_ms": null
     },
@@ -3090,9 +2684,23 @@
       "latency_ms": null
     },
     {
+      "name": "与凤行",
+      "url": "https://live.metshop.top/huya/26355866",
+      "logo": "https://live.fanmingming.cn/tv/与凤行.png",
+      "group": "其他频道",
+      "latency_ms": null
+    },
+    {
       "name": "中华特产",
       "url": "http://120.76.248.139/live/bfgd/4200000158.m3u8",
       "logo": "https://live.fanmingming.cn/tv/中华特产.png",
+      "group": "其他频道",
+      "latency_ms": null
+    },
+    {
+      "name": "乌龙闯情关",
+      "url": "https://live.metshop.top/huya/26355767",
+      "logo": "https://live.fanmingming.cn/tv/乌龙闯情关.png",
       "group": "其他频道",
       "latency_ms": null
     },
@@ -3104,16 +2712,9 @@
       "latency_ms": null
     },
     {
-      "name": "亚洲武侠",
-      "url": "http://php.jdshipin.com/TVOD/iptv.php?id=yzwx",
-      "logo": "https://live.fanmingming.cn/tv/亚洲武侠.png",
-      "group": "其他频道",
-      "latency_ms": null
-    },
-    {
-      "name": "仙剑奇侠传",
-      "url": "https://live.metshop.top/yy/1382749903",
-      "logo": "https://live.fanmingming.cn/tv/仙剑奇侠传.png",
+      "name": "亮剑",
+      "url": "https://live.metshop.top/huya/30080238",
+      "logo": "https://live.fanmingming.cn/tv/亮剑.png",
       "group": "其他频道",
       "latency_ms": null
     },
@@ -3121,13 +2722,6 @@
       "name": "优优宝贝",
       "url": "http://120.76.248.139/live/bfgd/4200000153.m3u8",
       "logo": "https://live.fanmingming.cn/tv/优优宝贝.png",
-      "group": "其他频道",
-      "latency_ms": null
-    },
-    {
-      "name": "伪装者",
-      "url": "https://live.metshop.top/yy/1354936244",
-      "logo": "https://live.fanmingming.cn/tv/伪装者.png",
       "group": "其他频道",
       "latency_ms": null
     },
@@ -3174,9 +2768,9 @@
       "latency_ms": null
     },
     {
-      "name": "喜羊羊与灰太狼",
-      "url": "https://live.metshop.top/huya/23865080",
-      "logo": "https://live.fanmingming.cn/tv/喜羊羊与灰太狼.png",
+      "name": "唐诡之西行",
+      "url": "https://live.metshop.top/huya/26355763",
+      "logo": "https://live.fanmingming.cn/tv/唐诡之西行.png",
       "group": "其他频道",
       "latency_ms": null
     },
@@ -3184,6 +2778,13 @@
       "name": "四海钓鱼",
       "url": "http://120.76.248.139/live/bfgd/4200000229.m3u8",
       "logo": "https://live.fanmingming.cn/tv/四海钓鱼.png",
+      "group": "其他频道",
+      "latency_ms": null
+    },
+    {
+      "name": "士兵突击",
+      "url": "https://live.metshop.top/huya/11342430",
+      "logo": "https://live.fanmingming.cn/tv/士兵突击.png",
       "group": "其他频道",
       "latency_ms": null
     },
@@ -3223,16 +2824,16 @@
       "latency_ms": null
     },
     {
-      "name": "妙手仁心",
-      "url": "https://live.metshop.top/huya/29465853",
-      "logo": "https://live.fanmingming.cn/tv/妙手仁心.png",
+      "name": "如懿传",
+      "url": "https://live.metshop.top/huya/29465868",
+      "logo": "https://live.fanmingming.cn/tv/如懿传.png",
       "group": "其他频道",
       "latency_ms": null
     },
     {
-      "name": "宇宙科幻合集",
-      "url": "https://live.metshop.top/huya/11342428",
-      "logo": "https://live.fanmingming.cn/tv/宇宙科幻合集.png",
+      "name": "妙手仁心",
+      "url": "https://live.metshop.top/huya/29465853",
+      "logo": "https://live.fanmingming.cn/tv/妙手仁心.png",
       "group": "其他频道",
       "latency_ms": null
     },
@@ -3258,23 +2859,30 @@
       "latency_ms": null
     },
     {
-      "name": "少年包青天第一部",
-      "url": "https://live.metshop.top/huya/11352958",
-      "logo": "https://live.fanmingming.cn/tv/少年包青天第一部.png",
+      "name": "庆余年",
+      "url": "https://live.metshop.top/huya/11352960",
+      "logo": "https://live.fanmingming.cn/tv/庆余年.png",
       "group": "其他频道",
       "latency_ms": null
     },
     {
-      "name": "少年包青天第三部",
-      "url": "https://live.metshop.top/yy/1382736814",
-      "logo": "https://live.fanmingming.cn/tv/少年包青天第三部.png",
+      "name": "康熙微服私访记",
+      "url": "https://live.metshop.top/huya/11342418",
+      "logo": "https://live.fanmingming.cn/tv/康熙微服私访记.png",
       "group": "其他频道",
       "latency_ms": null
     },
     {
-      "name": "少年包青天第二部",
-      "url": "https://live.metshop.top/huya/11342425",
-      "logo": "https://live.fanmingming.cn/tv/少年包青天第二部.png",
+      "name": "康熙王朝",
+      "url": "https://live.metshop.top/huya/11352940",
+      "logo": "https://live.fanmingming.cn/tv/康熙王朝.png",
+      "group": "其他频道",
+      "latency_ms": null
+    },
+    {
+      "name": "延禧攻略",
+      "url": "https://live.metshop.top/huya/26355864",
+      "logo": "https://live.fanmingming.cn/tv/延禧攻略.png",
       "group": "其他频道",
       "latency_ms": null
     },
@@ -3307,16 +2915,16 @@
       "latency_ms": null
     },
     {
-      "name": "新三国（斗鱼）",
-      "url": "https://live.metshop.top/douyu/5908256",
-      "logo": "https://live.fanmingming.cn/tv/新三国（斗鱼）.png",
+      "name": "新三国",
+      "url": "https://live.metshop.top/huya/11352944",
+      "logo": "https://live.fanmingming.cn/tv/新三国.png",
       "group": "其他频道",
       "latency_ms": null
     },
     {
-      "name": "新白娘子传奇",
-      "url": "https://live.metshop.top/yy/1354490667",
-      "logo": "https://live.fanmingming.cn/tv/新白娘子传奇.png",
+      "name": "新水浒传",
+      "url": "https://live.metshop.top/huya/11342384",
+      "logo": "https://live.fanmingming.cn/tv/新水浒传.png",
       "group": "其他频道",
       "latency_ms": null
     },
@@ -3335,16 +2943,23 @@
       "latency_ms": null
     },
     {
-      "name": "楚汉骄雄",
-      "url": "https://live.metshop.top/huya/29465854",
-      "logo": "https://live.fanmingming.cn/tv/楚汉骄雄.png",
+      "name": "柳舟计",
+      "url": "https://live.metshop.top/huya/23860039",
+      "logo": "https://live.fanmingming.cn/tv/柳舟计.png",
       "group": "其他频道",
       "latency_ms": null
     },
     {
-      "name": "欢乐颂",
-      "url": "https://live.metshop.top/yy/1382735624",
-      "logo": "https://live.fanmingming.cn/tv/欢乐颂.png",
+      "name": "梦中的那片海",
+      "url": "https://live.metshop.top/huya/26355765",
+      "logo": "https://live.fanmingming.cn/tv/梦中的那片海.png",
+      "group": "其他频道",
+      "latency_ms": null
+    },
+    {
+      "name": "楚汉骄雄",
+      "url": "https://live.metshop.top/huya/29465854",
+      "logo": "https://live.fanmingming.cn/tv/楚汉骄雄.png",
       "group": "其他频道",
       "latency_ms": null
     },
@@ -3384,44 +2999,16 @@
       "latency_ms": null
     },
     {
-      "name": "港台电视31",
-      "url": "https://cdn5.163189.xyz/live/rthk31/stream.m3u8",
-      "logo": "https://live.fanmingming.cn/tv/港台电视31.png",
-      "group": "其他频道",
-      "latency_ms": null
-    },
-    {
-      "name": "港台电视32",
-      "url": "https://cdn5.163189.xyz/live/rthk32/stream.m3u8",
-      "logo": "https://live.fanmingming.cn/tv/港台电视32.png",
-      "group": "其他频道",
-      "latency_ms": null
-    },
-    {
-      "name": "漫画解说",
-      "url": "https://www.goodiptv.club/douyu/5907076",
-      "logo": "https://live.fanmingming.cn/tv/漫画解说.png",
+      "name": "流水迢迢",
+      "url": "https://live.metshop.top/huya/23865036",
+      "logo": "https://live.fanmingming.cn/tv/流水迢迢.png",
       "group": "其他频道",
       "latency_ms": null
     },
     {
       "name": "澳视卫星",
-      "url": "http://php.jdshipin.com:8880/TVOD/iptv.php?id=as",
+      "url": "http://r.jdshipin.com/QFhCq",
       "logo": "https://live.fanmingming.cn/tv/澳视卫星.png",
-      "group": "其他频道",
-      "latency_ms": null
-    },
-    {
-      "name": "澳视澳门",
-      "url": "http://r.jdshipin.com/n2YZI",
-      "logo": "https://live.fanmingming.cn/tv/澳视澳门.png",
-      "group": "其他频道",
-      "latency_ms": null
-    },
-    {
-      "name": "灌篮高手",
-      "url": "https://live.metshop.top/yy/1382735626",
-      "logo": "https://live.fanmingming.cn/tv/灌篮高手.png",
       "group": "其他频道",
       "latency_ms": null
     },
@@ -3429,20 +3016,6 @@
       "name": "爱情公寓",
       "url": "https://live.metshop.top/huya/11336726",
       "logo": "https://live.fanmingming.cn/tv/爱情公寓.png",
-      "group": "其他频道",
-      "latency_ms": null
-    },
-    {
-      "name": "爱情公寓（斗鱼）",
-      "url": "https://live.metshop.top/douyu/4105989",
-      "logo": "https://live.fanmingming.cn/tv/爱情公寓（斗鱼）.png",
-      "group": "其他频道",
-      "latency_ms": null
-    },
-    {
-      "name": "父母爱情",
-      "url": "https://live.metshop.top/yy/1354926650",
-      "logo": "https://live.fanmingming.cn/tv/父母爱情.png",
       "group": "其他频道",
       "latency_ms": null
     },
@@ -3461,16 +3034,16 @@
       "latency_ms": null
     },
     {
-      "name": "环球旅游",
-      "url": "http://120.76.248.139/live/bfgd/4200000147.m3u8",
-      "logo": "https://live.fanmingming.cn/tv/环球旅游.png",
+      "name": "玫瑰的故事",
+      "url": "https://live.metshop.top/huya/23865142",
+      "logo": "https://live.fanmingming.cn/tv/玫瑰的故事.png",
       "group": "其他频道",
       "latency_ms": null
     },
     {
-      "name": "环球电视",
-      "url": "http://utv1.hqtvzb.com:9999/hls/world.m3u8",
-      "logo": "https://live.fanmingming.cn/tv/环球电视.png",
+      "name": "环球旅游",
+      "url": "http://120.76.248.139/live/bfgd/4200000147.m3u8",
+      "logo": "https://live.fanmingming.cn/tv/环球旅游.png",
       "group": "其他频道",
       "latency_ms": null
     },
@@ -3496,22 +3069,8 @@
       "latency_ms": null
     },
     {
-      "name": "神探狄仁杰第三部",
-      "url": "https://live.metshop.top/douyu/6027991",
-      "logo": "https://live.fanmingming.cn/tv/神探狄仁杰第三部.png",
-      "group": "其他频道",
-      "latency_ms": null
-    },
-    {
-      "name": "神探狄仁杰第二部",
-      "url": "https://live.metshop.top/douyu/12655359",
-      "logo": "https://live.fanmingming.cn/tv/神探狄仁杰第二部.png",
-      "group": "其他频道",
-      "latency_ms": null
-    },
-    {
       "name": "神雕侠侣",
-      "url": "http://live.metshop.top/yy/1351762426",
+      "url": "https://live.metshop.top/huya/11352964",
       "logo": "https://live.fanmingming.cn/tv/神雕侠侣.png",
       "group": "其他频道",
       "latency_ms": null
@@ -3524,9 +3083,9 @@
       "latency_ms": null
     },
     {
-      "name": "美亚C+",
-      "url": "http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/03.m3u8",
-      "logo": "https://live.fanmingming.cn/tv/美亚C+.png",
+      "name": "芈月传",
+      "url": "https://live.metshop.top/huya/11352975",
+      "logo": "https://live.fanmingming.cn/tv/芈月传.png",
       "group": "其他频道",
       "latency_ms": null
     },
@@ -3552,13 +3111,6 @@
       "latency_ms": null
     },
     {
-      "name": "西游记续集",
-      "url": "https://live.metshop.top/douyu/3113309",
-      "logo": "https://live.fanmingming.cn/tv/西游记续集.png",
-      "group": "其他频道",
-      "latency_ms": null
-    },
-    {
       "name": "谈判专家",
       "url": "https://live.metshop.top/yy/1382735560",
       "logo": "https://live.fanmingming.cn/tv/谈判专家.png",
@@ -3580,23 +3132,9 @@
       "latency_ms": null
     },
     {
-      "name": "重温经典",
-      "url": "http://8.138.7.223/tv/cwjd.php",
-      "logo": "https://live.fanmingming.cn/tv/重温经典.png",
-      "group": "其他频道",
-      "latency_ms": null
-    },
-    {
       "name": "野蛮亲家",
       "url": "https://live.metshop.top/huya/23863796",
       "logo": "https://live.fanmingming.cn/tv/野蛮亲家.png",
-      "group": "其他频道",
-      "latency_ms": null
-    },
-    {
-      "name": "金庸武侠",
-      "url": "https://live.metshop.top/huya/11342435",
-      "logo": "https://live.fanmingming.cn/tv/金庸武侠.png",
       "group": "其他频道",
       "latency_ms": null
     },
@@ -3615,6 +3153,13 @@
       "latency_ms": null
     },
     {
+      "name": "铁齿铜牙纪晓岚",
+      "url": "https://live.metshop.top/huya/11342396",
+      "logo": "https://live.fanmingming.cn/tv/铁齿铜牙纪晓岚.png",
+      "group": "其他频道",
+      "latency_ms": null
+    },
+    {
       "name": "闯关东",
       "url": "http://173.208.234.146/live/lbchuangguandong.m3u8",
       "logo": "https://live.fanmingming.cn/tv/闯关东.png",
@@ -3629,9 +3174,30 @@
       "latency_ms": null
     },
     {
-      "name": "隋唐英雄传",
-      "url": "https://live.metshop.top/yy/1352475619",
-      "logo": "https://live.fanmingming.cn/tv/隋唐英雄传.png",
+      "name": "陈情令",
+      "url": "https://live.metshop.top/huya/29465862",
+      "logo": "https://live.fanmingming.cn/tv/陈情令.png",
+      "group": "其他频道",
+      "latency_ms": null
+    },
+    {
+      "name": "雪豹",
+      "url": "https://live.metshop.top/huya/29580970",
+      "logo": "https://live.fanmingming.cn/tv/雪豹.png",
+      "group": "其他频道",
+      "latency_ms": null
+    },
+    {
+      "name": "鬼吹灯之怒晴湘西",
+      "url": "https://live.metshop.top/huya/11602075",
+      "logo": "https://live.fanmingming.cn/tv/鬼吹灯之怒晴湘西.png",
+      "group": "其他频道",
+      "latency_ms": null
+    },
+    {
+      "name": "鬼吹灯之龙岭迷窟",
+      "url": "https://live.metshop.top/huya/29465863",
+      "logo": "https://live.fanmingming.cn/tv/鬼吹灯之龙岭迷窟.png",
       "group": "其他频道",
       "latency_ms": null
     },
